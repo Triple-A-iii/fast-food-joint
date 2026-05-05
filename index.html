@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>GRUB SHACK — Seriously Good Food</title>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Barlow:ital,wght@0,400;0,600;0,700;1,400;1,700&family=Barlow+Condensed:wght@700;900&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="cursor" id="cursor"></div>
+
+  <!-- NAV -->
+  <nav>
+    <div class="logo">GRUB<span style="color:var(--red)">.</span>SHACK</div>
+    <ul class="nav-links">
+      <li><a href="#menu">Menu</a></li>
+      <li><a href="#deals">Deals</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#order" class="btn btn-yellow" style="padding:0.4rem 1rem;">Order Now</a></li>
+    </ul>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero" id="home">
+    <div class="hero-bg"></div>
+    <div class="hero-stripe"></div>
+    <div class="hero-deco">EAT</div>
+    <div class="hero-content">
+      <div class="hero-tag">🔥 Now Open Late — Till 2AM</div>
+      <h1>Seriously <span class="highlight">Good</span> Food.</h1>
+      <p class="hero-sub">Burgers stacked high, fries that hit different, and combos that make your wallet happy. No fancy nonsense — just real, bold flavour.</p>
+      <div class="hero-btns">
+        <a href="#menu" class="btn btn-yellow">See Our Menu</a>
+        <a href="#order" class="btn btn-outline">Order Online</a>
+      </div>
+    </div>
+    <div class="hero-badge">
+      <span>₦1,200</span>
+      <span>Combo Meals From</span>
+    </div>
+  </section>
+
+  <!-- MARQUEE -->
+  <div class="marquee-section">
+    <div class="marquee-track">
+      <span>Smash Burgers</span><span class="dot">★</span>
+      <span>Loaded Fries</span><span class="dot">★</span>
+      <span>Crispy Chicken</span><span class="dot">★</span>
+      <span>Milkshakes</span><span class="dot">★</span>
+      <span>Combo Deals</span><span class="dot">★</span>
+      <span>Late Night Orders</span><span class="dot">★</span>
+      <span>Delivery Available</span><span class="dot">★</span>
+    </div>
+  </div>
+
+  <!-- MENU -->
+  <section class="menu-section" id="menu">
+    <div class="section-header">
+      <div>
+        <div class="section-label">What We Serve</div>
+        <h2>The Menu</h2>
+      </div>
+      <a href="#order" class="btn btn-yellow">Order Now</a>
+    </div>
+
+    <div class="menu-tabs">
+      <button class="tab active" onclick="filterMenu('all', this)">All</button>
+      <button class="tab" onclick="filterMenu('burgers', this)">Burgers</button>
+      <button class="tab" onclick="filterMenu('sides', this)">Sides</button>
+      <button class="tab" onclick="filterMenu('drinks', this)">Drinks</button>
+      <button class="tab" onclick="filterMenu('combos', this)">Combos</button>
+    </div>
+
+    <div class="menu-grid" id="menuGrid">
+      <!-- Cards injected by JS -->
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="about-section" id="about">
+    <div class="about-visual">
+      <div class="about-box about-box-main">
+        <span>EST</span>
+        <span>2019</span>
+        <small>Lagos, Nigeria</small>
+      </div>
+      <div class="about-box about-box-accent">
+        <span>100%</span>
+        <small>Fresh Daily</small>
+      </div>
+    </div>
+    <div class="about-text">
+      <div class="section-label">Our Story</div>
+      <h2>Built on Bold Flavour</h2>
+      <p>Grub Shack started in 2019 from a single food truck in Lagos. We cook every patty from scratch. No shortcuts. Never will.</p>
+      <div class="stats-row">
+        <div class="stat">
+          <div class="stat-num">4</div>
+          <div class="stat-label">Locations</div>
+        </div>
+        <div class="stat">
+          <div class="stat-num">50K+</div>
+          <div class="stat-label">Happy Customers</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- DEALS -->
+  <section class="deals-section" id="deals">
+    <div class="section-label">Limited Time</div>
+    <h2>Hot Deals</h2>
+    <div class="deals-grid" id="dealsGrid">
+        <!-- Deals can also be dynamic, but for now hardcoded with images -->
+      <div class="deal-card featured">
+        <div class="deal-tag">⚡ Best Value</div>
+        <div class="deal-name">The Big Stack Combo</div>
+        <p class="deal-desc">Double smash burger + large fries + any drink.</p>
+        <div class="deal-price">₦2,500</div>
+        <img src="https://images.unsplash.com/photo-1594212699903-ec8a3eca50f5?q=80&w=500&auto=format&fit=crop" class="deal-visual-img" alt="Combo">
+        <a href="#order" class="btn btn-red">Grab This Deal</a>
+      </div>
+      
+      <div class="deal-card">
+        <div class="deal-tag">🔥 Daily Special</div>
+        <div class="deal-name">Chicken Tuesday</div>
+        <div class="deal-price">₦800</div>
+        <img src="https://images.unsplash.com/photo-1562967914-608f82629710?q=80&w=300&auto=format&fit=crop" class="deal-visual-img secondary" alt="Chicken">
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-brand">
+      <span class="logo">GRUB<span style="color:var(--red)">.</span>SHACK</span>
+      <p>Real food. Bold flavour. No nonsense.</p>
+    </div>
+  </footer>
+
+  <div class="cart-toast" id="cartToast">✓ Added!</div>
+
+  <script src="script.js"></script>
+</body>
+</html>
